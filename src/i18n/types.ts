@@ -26,6 +26,7 @@ export interface UiDictionary {
     ctaProjects: string
     ctaContact: string
     ctaResume: string
+    photoAlt: string
   }
   about: {
     kicker: string

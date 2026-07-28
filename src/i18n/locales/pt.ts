@@ -28,6 +28,7 @@ export const pt = {
     ctaProjects: 'Ver Projetos',
     ctaContact: 'Entrar em Contato',
     ctaResume: 'Baixar Currículo',
+    photoAlt: 'Foto de Igor Bione',
   },
   about: {
     kicker: 'Quem sou eu',

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://igorbione.github.io/portolio-igor-bione/sitemap.xml
+Sitemap: https://igorbione.github.io/portfolio-igor-bione/sitemap.xml
