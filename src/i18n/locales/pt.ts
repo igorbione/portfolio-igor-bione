@@ -3,7 +3,7 @@ import type { UiDictionary } from '../types'
 export const pt = {
   meta: {
     htmlLang: 'pt-BR',
-    title: 'Igor Bione — Cientista de Dados',
+    title: 'Igor Bione, Cientista de Dados',
     description:
       'Igor Bione, cientista de dados full-stack: forecasting, IA generativa e automação aplicados a problemas reais de negócio.',
   },
@@ -22,7 +22,7 @@ export const pt = {
     kicker: 'Dados → ML → IA Generativa',
     name: 'Igor Bione',
     role: 'Cientista de Dados',
-    tagline: 'Dados que viram decisão — e resultado mensurável.',
+    tagline: 'Dados que viram decisão e resultado mensurável.',
     subTagline:
       'Forecasting, IA generativa e automação aplicados a problemas reais de negócio.',
     ctaProjects: 'Ver Projetos',
@@ -34,9 +34,9 @@ export const pt = {
     kicker: 'Quem sou eu',
     heading: 'Sobre',
     intro:
-      'Igor Bione é cientista de dados com atuação de ponta a ponta: da engenharia de pipelines ao deploy de modelos de machine learning em produção, passando por automação com IA generativa e comunicação de resultados direto para a diretoria. Já entregou modelos de forecasting que reduziram desperdício em 45%, sistemas de recomendação que aumentaram vendas em 25% e agentes de IA generativa em produção que já geraram R$ 3 milhões em vendas. MBA em Data Science & Analytics pela USP/Esalq e doutorado em modelagem estatística aplicada (UFG).',
+      'Sou cientista de dados com atuação de ponta a ponta: da engenharia de pipelines ao deploy de modelos de machine learning em produção, com MLOps em ambiente Databricks e Azure DevOps, passando por automação com IA generativa e comunicação de resultados direto para a diretoria. Já entreguei modelos de forecasting que reduziram desperdício em 45%, sistemas de recomendação que aumentaram vendas em 25% e agentes de IA generativa em produção. MBA em Data Science & Analytics pela USP/Esalq e doutorado em modelagem estatística aplicada (UFG).',
     quote:
-      'Todo projeto começa com a mesma pergunta: qual é o problema de negócio por trás desse número? Antes de abrir um notebook, Igor mapeia o processo, entende a dor da área e só então desenha a solução — modelo, automação ou dashboard, o que resolver mais direto. Foi assim que uma observação de estoque virou um modelo de forecasting em produção com 45% menos desperdício, e uma tabela de transações virou um sistema de recomendação testado em A/B com 25% mais vendas. O resultado que importa não é o modelo em si — é a decisão que ele destrava.',
+      'Todo projeto começa com a mesma pergunta: qual é o problema de negócio por trás desse número? Antes de abrir um notebook, eu mapeio o processo, entendo a dor da área e só então desenho a solução: modelo, automação ou dashboard, o que resolver mais direto. Foi assim que uma observação de estoque virou um modelo de forecasting em produção com 45% menos desperdício, e uma tabela de transações virou um sistema de recomendação testado em A/B com 25% mais vendas. O resultado que importa não é o modelo em si. É a decisão que ele destrava.',
     cardsHeading: 'Onde eu entrego valor',
     timelineHeading: 'Trajetória',
     skillsHeading: 'Skills',

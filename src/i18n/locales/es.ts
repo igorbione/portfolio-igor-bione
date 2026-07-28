@@ -3,7 +3,7 @@ import type { UiDictionary } from '../types'
 export const es = {
   meta: {
     htmlLang: 'es',
-    title: 'Igor Bione — Científico de Datos',
+    title: 'Igor Bione, Científico de Datos',
     description:
       'Igor Bione, científico de datos full-stack: forecasting, IA generativa y automatización aplicados a problemas reales de negocio.',
   },
@@ -22,7 +22,7 @@ export const es = {
     kicker: 'Datos → ML → IA Generativa',
     name: 'Igor Bione',
     role: 'Científico de Datos',
-    tagline: 'Datos que se convierten en decisiones — y resultados medibles.',
+    tagline: 'Datos que se convierten en decisiones y resultados medibles.',
     subTagline:
       'Forecasting, IA generativa y automatización aplicados a problemas reales de negocio.',
     ctaProjects: 'Ver Proyectos',
@@ -34,9 +34,9 @@ export const es = {
     kicker: 'Quién soy',
     heading: 'Sobre mí',
     intro:
-      'Igor Bione es científico de datos con actuación de punta a punta: desde la ingeniería de pipelines hasta el despliegue de modelos de machine learning en producción, pasando por automatización con IA generativa y comunicación de resultados directamente a la dirección. Ha entregado modelos de forecasting que redujeron el desperdicio en un 45%, sistemas de recomendación que aumentaron las ventas en un 25% y agentes de IA generativa en producción que ya generaron R$ 3 millones en ventas. MBA en Data Science & Analytics por USP/Esalq y doctorado en modelado estadístico aplicado (UFG).',
+      'Soy científico de datos con actuación de punta a punta: desde la ingeniería de pipelines hasta el despliegue de modelos de machine learning en producción, con MLOps en un entorno Databricks y Azure DevOps, pasando por automatización con IA generativa y comunicación de resultados directamente a la dirección. Ya entregué modelos de forecasting que redujeron el desperdicio en un 45%, sistemas de recomendación que aumentaron las ventas en un 25% y agentes de IA generativa en producción. MBA en Data Science & Analytics por USP/Esalq y doctorado en modelado estadístico aplicado (UFG).',
     quote:
-      'Todo proyecto empieza con la misma pregunta: ¿cuál es el problema de negocio detrás de ese número? Antes de abrir un notebook, Igor mapea el proceso, entiende el dolor del área y solo entonces diseña la solución — modelo, automatización o dashboard, lo que resuelva de forma más directa. Así fue como una observación de inventario se convirtió en un modelo de forecasting en producción con un 45% menos de desperdicio, y una tabla de transacciones se convirtió en un sistema de recomendación probado en A/B con un 25% más de ventas. Lo que importa no es el modelo en sí — es la decisión que desbloquea.',
+      'Todo proyecto empieza con la misma pregunta: ¿cuál es el problema de negocio detrás de ese número? Antes de abrir un notebook, yo mapeo el proceso, entiendo el dolor del área y solo entonces diseño la solución: modelo, automatización o dashboard, lo que resuelva de forma más directa. Así fue como una observación de inventario se convirtió en un modelo de forecasting en producción con un 45% menos de desperdicio, y una tabla de transacciones se convirtió en un sistema de recomendación probado en A/B con un 25% más de ventas. Lo que importa no es el modelo en sí. Es la decisión que desbloquea.',
     cardsHeading: 'Dónde entrego valor',
     timelineHeading: 'Trayectoria',
     skillsHeading: 'Habilidades',

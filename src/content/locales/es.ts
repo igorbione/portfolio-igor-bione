@@ -9,7 +9,7 @@ export const es = {
         items: [
           'Modelo de forecasting (LSTM + Prophet) que redujo en un 45% el desperdicio de A&B en una cadena hotelera.',
           'Sistema de recomendación que aumentó en un 25% la venta de productos clave (validado por test A/B).',
-          'Agente de IA de ventas en producción con R$ 3 millones generados en 9 meses.',
+          'Agentes de IA en producción que generaron ahorro de tiempo medible en las operaciones comerciales.',
           'R$ 44 millones en deudas mapeadas y modelo de segmentación para elevar la conversión de cobranza del 50% al 65%.',
         ],
       },
@@ -35,28 +35,28 @@ export const es = {
     timeline: [
       {
         id: 'academicFormation',
-        period: '2014–2024',
+        period: '2014-2024',
         milestone:
           'Formación académica (Biología, Maestría y Doctorado, UFG, con un período en la Università degli Studi di Napoli Federico II) e inicio en modelado predictivo y Machine Learning',
       },
       {
         id: 'mba',
-        period: 'Oct/2023–Jul/2025',
+        period: 'Oct/2023-Jul/2025',
         milestone: 'MBA en Data Science & Analytics, USP/Esalq',
       },
       {
         id: 'systemaNaturae',
-        period: 'Abr–Dic/2024',
-        milestone: 'Analista de Datos, Systema Naturae — automatización de informes técnicos',
+        period: 'Abr-Dic/2024',
+        milestone: 'Analista de Datos, Systema Naturae (automatización de informes técnicos)',
       },
       {
         id: 'wamStart',
-        period: 'Dic/2024–presente',
+        period: 'Dic/2024-presente',
         milestone: 'Científico de Datos, WAM Group',
       },
       {
         id: 'consulting',
-        period: 'Mar–Ago/2025',
+        period: 'Mar-Ago/2025',
         milestone: 'Consultoría independiente en Datos e IA (en paralelo con WAM Group)',
       },
       {
@@ -71,7 +71,7 @@ export const es = {
       },
     ],
     timelineFootnote:
-      'Formación en curso — Análisis y Desarrollo de Sistemas, Faculdade GRAN, finalización prevista en 2027.',
+      'Formación en curso: Análisis y Desarrollo de Sistemas, Faculdade GRAN, finalización prevista en 2027.',
     skillsGroups: [
       {
         id: 'languages',
@@ -126,7 +126,7 @@ export const es = {
       tags: ['Python', 'Analytics', 'Freelance'],
     },
     librasVisaoComputacional: {
-      title: 'Libras — Visión Computacional',
+      title: 'Libras: Visión Computacional',
       description: 'Modelo de visión computacional para el reconocimiento de Libras (lengua de señas brasileña).',
       tags: ['Python', 'Computer Vision', 'Deep Learning'],
     },
@@ -143,7 +143,7 @@ export const es = {
       description: 'Material didáctico de un curso de programación en R.',
     },
     minicursoEnm: {
-      title: 'Minicurso ENM — Machine Learning Aplicado a la Ecología',
+      title: 'Minicurso ENM: Machine Learning Aplicado a la Ecología',
       description: 'Curso de ML aplicado a la ecología.',
     },
   },

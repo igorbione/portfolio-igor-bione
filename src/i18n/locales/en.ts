@@ -3,7 +3,7 @@ import type { UiDictionary } from '../types'
 export const en = {
   meta: {
     htmlLang: 'en',
-    title: 'Igor Bione — Data Scientist',
+    title: 'Igor Bione, Data Scientist',
     description:
       'Igor Bione, full-stack data scientist: forecasting, generative AI and automation applied to real business problems.',
   },
@@ -22,7 +22,7 @@ export const en = {
     kicker: 'Data → ML → Generative AI',
     name: 'Igor Bione',
     role: 'Data Scientist',
-    tagline: 'Data that becomes decisions — and measurable results.',
+    tagline: 'Data that becomes decisions and measurable results.',
     subTagline:
       'Forecasting, generative AI and automation applied to real business problems.',
     ctaProjects: 'View Projects',
@@ -34,9 +34,9 @@ export const en = {
     kicker: 'Who I am',
     heading: 'About',
     intro:
-      'Igor Bione is a full-stack data scientist working end to end: from pipeline engineering to deploying machine learning models in production, through generative-AI automation and communicating results straight to leadership. He has delivered forecasting models that cut waste by 45%, recommendation systems that increased sales by 25%, and production generative-AI agents that have already generated R$3 million in sales. MBA in Data Science & Analytics from USP/Esalq and a PhD in applied statistical modeling (UFG).',
+      "I'm a full-stack data scientist working end to end: from pipeline engineering to deploying machine learning models in production, with MLOps in a Databricks and Azure DevOps environment, through generative AI automation and communicating results straight to leadership. I've delivered forecasting models that cut waste by 45%, recommendation systems that increased sales by 25%, and production generative AI agents. MBA in Data Science & Analytics from USP/Esalq and a PhD in applied statistical modeling (UFG).",
     quote:
-      "Every project starts with the same question: what's the business problem behind this number? Before opening a notebook, Igor maps the process, understands the pain point, and only then designs the solution — model, automation or dashboard, whatever solves it most directly. That's how an inventory observation became a production forecasting model with 45% less waste, and a transactions table became a recommendation system A/B-tested to a 25% sales lift. What matters isn't the model itself — it's the decision it unlocks.",
+      "Every project starts with the same question: what's the business problem behind this number? Before opening a notebook, I map the process, understand the pain point, and only then design the solution: model, automation or dashboard, whatever solves it most directly. That's how an inventory observation became a production forecasting model with 45% less waste, and a transactions table became a recommendation system A/B-tested to a 25% sales lift. What matters isn't the model itself. It's the decision it unlocks.",
     cardsHeading: 'Where I deliver value',
     timelineHeading: 'Timeline',
     skillsHeading: 'Skills',

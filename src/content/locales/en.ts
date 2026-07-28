@@ -9,7 +9,7 @@ export const en = {
         items: [
           'Forecasting model (LSTM + Prophet) that cut F&B waste by 45% at a hotel chain.',
           'Recommendation system that increased sales of key products by 25% (validated by A/B testing).',
-          'Production sales AI agent that generated R$3 million in 9 months.',
+          'Production AI agents that saved measurable time in commercial operations.',
           'R$44 million in debt mapped, with a segmentation model that raised collection conversion from 50% to 65%.',
         ],
       },
@@ -35,28 +35,28 @@ export const en = {
     timeline: [
       {
         id: 'academicFormation',
-        period: '2014–2024',
+        period: '2014-2024',
         milestone:
           "Academic background (Biology, Master's and PhD, UFG, with a period at Università degli Studi di Napoli Federico II) and start in predictive modeling and Machine Learning",
       },
       {
         id: 'mba',
-        period: 'Oct/2023–Jul/2025',
+        period: 'Oct/2023-Jul/2025',
         milestone: 'MBA in Data Science & Analytics, USP/Esalq',
       },
       {
         id: 'systemaNaturae',
-        period: 'Apr–Dec/2024',
-        milestone: 'Data Analyst, Systema Naturae — technical report automation',
+        period: 'Apr-Dec/2024',
+        milestone: 'Data Analyst, Systema Naturae (technical report automation)',
       },
       {
         id: 'wamStart',
-        period: 'Dec/2024–present',
+        period: 'Dec/2024-present',
         milestone: 'Data Scientist, WAM Group',
       },
       {
         id: 'consulting',
-        period: 'Mar–Aug/2025',
+        period: 'Mar-Aug/2025',
         milestone: 'Independent Data & AI consulting (in parallel with WAM Group)',
       },
       {
@@ -71,7 +71,7 @@ export const en = {
       },
     ],
     timelineFootnote:
-      'Ongoing degree — Systems Analysis and Development, Faculdade GRAN, expected completion 2027.',
+      'Ongoing degree: Systems Analysis and Development, Faculdade GRAN, expected completion 2027.',
     skillsGroups: [
       {
         id: 'languages',
@@ -126,7 +126,7 @@ export const en = {
       tags: ['Python', 'Analytics', 'Freelance'],
     },
     librasVisaoComputacional: {
-      title: 'Libras — Computer Vision',
+      title: 'Libras: Computer Vision',
       description: 'Computer vision model for recognizing Brazilian Sign Language (Libras).',
       tags: ['Python', 'Computer Vision', 'Deep Learning'],
     },
@@ -143,7 +143,7 @@ export const en = {
       description: 'Teaching material for an R programming course.',
     },
     minicursoEnm: {
-      title: 'ENM Workshop — Machine Learning Applied to Ecology',
+      title: 'ENM Workshop: Machine Learning Applied to Ecology',
       description: 'ML workshop applied to ecology.',
     },
   },

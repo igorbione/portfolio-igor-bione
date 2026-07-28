@@ -101,6 +101,11 @@ export const writingArticles: WritingArticleStructural[] = [
     url: 'https://www.linkedin.com/pulse/como-um-bi%C3%B3logo-foi-virar-cientista-de-dados-igor-bione-zgz2f/',
     title: 'Como um biólogo foi virar cientista de dados',
   },
+  {
+    id: 'viesCognitivosMl',
+    url: 'https://www.linkedin.com/pulse/modelos-de-machine-learning-também-são-enviesados-lições-igor-bione-hvnjf/',
+    title: 'Modelos de Machine Learning Também São Enviesados: Lições de UX Cognitiva para Cientistas de Dados',
+  },
 ]
 
 export interface PaperStructural {
