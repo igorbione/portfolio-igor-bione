@@ -1,0 +1,14 @@
+{
+  "name": "Igor Bione — Cientista de Dados",
+  "short_name": "Igor Bione",
+  "description": "Portfólio de Igor Bione, cientista de dados full-stack.",
+  "start_url": "/portolio-igor-bione/",
+  "scope": "/portolio-igor-bione/",
+  "display": "browser",
+  "background_color": "#0F1117",
+  "theme_color": "#0F1117",
+  "icons": [
+    { "src": "/portolio-igor-bione/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/portolio-igor-bione/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
